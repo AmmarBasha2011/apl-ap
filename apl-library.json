@@ -1,0 +1,20 @@
+{
+  "name": "ap",
+  "package": "ap-cli",
+  "version": "1.0.0",
+  "title": "مكتبة ap للغة APL",
+  "description": "مكتبة ap للغة APL. كلمات عربية للغة APL تلف حزمة ap.",
+  "entry": "ap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ap-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ap"
+}
